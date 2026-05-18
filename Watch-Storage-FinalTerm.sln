@@ -1,0 +1,38 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.5.2.0
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WatchStorage", "WatchStorage", "{4E0B9465-AA63-84BD-DD2E-2A8042BA2E66}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "WatchStorage.Winforms", "WatchStorage.Winforms", "{AB249637-6BB1-EDB8-2F17-C74D71AA426D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WatchStorage", "WatchStorage\WatchStorage\WatchStorage.csproj", "{E09C9751-AE4B-ECED-1472-929B106B3E92}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WatchStorage.Winforms", "WatchStorage.Winforms\WatchStorage.Winforms\WatchStorage.Winforms.csproj", "{35655AA9-1EE3-C495-4CAB-FB060D1772FA}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E09C9751-AE4B-ECED-1472-929B106B3E92}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E09C9751-AE4B-ECED-1472-929B106B3E92}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E09C9751-AE4B-ECED-1472-929B106B3E92}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E09C9751-AE4B-ECED-1472-929B106B3E92}.Release|Any CPU.Build.0 = Release|Any CPU
+		{35655AA9-1EE3-C495-4CAB-FB060D1772FA}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{35655AA9-1EE3-C495-4CAB-FB060D1772FA}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{35655AA9-1EE3-C495-4CAB-FB060D1772FA}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{35655AA9-1EE3-C495-4CAB-FB060D1772FA}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{E09C9751-AE4B-ECED-1472-929B106B3E92} = {4E0B9465-AA63-84BD-DD2E-2A8042BA2E66}
+		{35655AA9-1EE3-C495-4CAB-FB060D1772FA} = {AB249637-6BB1-EDB8-2F17-C74D71AA426D}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {FF3E8E34-EEFA-4FE4-B603-34FCEF945A92}
+	EndGlobalSection
+EndGlobal

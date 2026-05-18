@@ -1,0 +1,48 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\.NET\\Watch-Storage-FinalTerm\\WatchStorage.Winforms\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A255CBA4-9F2E-4A0F-9AEE-1AF0E9448D5F}|WatchStorage.Winforms\\WatchStorage.Winforms.csproj|d:\\.net\\watch-storage-finalterm\\watchstorage.winforms\\watchstorage.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A255CBA4-9F2E-4A0F-9AEE-1AF0E9448D5F}|WatchStorage.Winforms\\WatchStorage.Winforms.csproj|solutionrelative:watchstorage.winforms\\form1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Form1.cs [Design]",
+              "DocumentMoniker": "D:\\.NET\\Watch-Storage-FinalTerm\\WatchStorage.Winforms\\WatchStorage.Winforms\\Form1.cs",
+              "RelativeDocumentMoniker": "WatchStorage.Winforms\\Form1.cs",
+              "ToolTip": "D:\\.NET\\Watch-Storage-FinalTerm\\WatchStorage.Winforms\\WatchStorage.Winforms\\Form1.cs [Design]",
+              "RelativeToolTip": "WatchStorage.Winforms\\Form1.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-27T15:15:51.602Z",
+              "EditorCaption": " [Design]"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

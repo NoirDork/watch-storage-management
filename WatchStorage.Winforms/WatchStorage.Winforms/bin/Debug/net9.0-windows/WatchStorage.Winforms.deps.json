@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "WatchStorage.Winforms/1.0.0": {
+        "runtime": {
+          "WatchStorage.Winforms.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WatchStorage.Winforms/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

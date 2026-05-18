@@ -1,0 +1,366 @@
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\appsettings.Development.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\appsettings.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.staticwebassets.runtime.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.staticwebassets.endpoints.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.exe
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.deps.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.runtimeconfig.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.pdb
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.AssemblyInfoInputs.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.AssemblyInfo.cs
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.csproj.CoreCompileInputs.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.MvcApplicationPartsAssemblyInfo.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.RazorAssemblyInfo.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.RazorAssemblyInfo.cs
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\scopedcss\bundle\WatchStorage.styles.css
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\scopedcss\projectbundle\WatchStorage.bundle.scp.css
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\88vxrmle6x-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\xj2uibqnkk-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\pq3t7ccxa7-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\myjsjuevzi-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\us5k8enbny-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\n6q5zri18v-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\2js1sp67d6-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\fdxxxw4oau-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\q2pkdq01h3-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\oahtla1f38-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zojcbkjitg-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\yzqhpnpzve-{0}-ub07r2b239-ub07r2b239.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\lzacm9lvyb-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qk9p0kllz6-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\xy0lgq326h-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\uxi4499ktj-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\bswwg1emg4-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\p0cg1bav7l-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zwqwoxgzsc-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\65flvar7y0-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\35dmuuo74g-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\b2qo25bsnu-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\30k7yk2y8p-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\vtt2pn0q9s-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\rt94f3vovc-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\hxg9l0kbdf-{0}-06098lyss8-06098lyss8.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qshbyh42zo-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\al3lej7ojb-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\7v9u11fkx2-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\59fcn05mel-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zstfhim129-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qbc9gtgs9u-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\j6rgy8qlbe-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\m7h2ym45m1-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zcij867no6-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\sra654zhmi-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\tlaokxly7d-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\m2bl06bjuq-{0}-493y06b0oq-493y06b0oq.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\k15bvy2fbd-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\m5mwv97wln-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\50tz9hg0o3-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\3ek8pwxcfq-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\vsmp9dol66-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\rdj1leu9z1-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\aw3cd73i0m-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\byjqt9bjmv-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qq3q46oarb-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qr57e8v2l6-{0}-47otxtyo56-47otxtyo56.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\25swo46gqc-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\6cz3mxyj7a-{0}-356vix0kms-356vix0kms.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\exx7awzeok-{0}-83jwlth58m-83jwlth58m.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\lus00w7hr0-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\d76b1h9hs5-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\vhc1n81o25-{0}-ag7o75518u-ag7o75518u.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\1b9et955np-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\71syy8ojww-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\4efn77if1m-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zglp6xnsar-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\cngyf7deek-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\mpk3w65ugq-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\w1mkm7wgse-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\l5sbwgexrw-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\tstt2u78pf-{0}-9cypy1mj4o-9cypy1mj4o.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\9iogv1ce2w-{0}-9cypy1mj4o-9cypy1mj4o.gz
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.build.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.development.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\swae.build.ex.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\refint\WatchStorage.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.pdb
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.genruntimeconfig.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\ref\WatchStorage.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Azure.Core.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Azure.Identity.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.ClientModel.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Memory.Data.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.csproj.AssemblyReference.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchSto.20C58D9A.Up2Date
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\appsettings.Development.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\appsettings.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.staticwebassets.endpoints.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.staticwebassets.runtime.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.exe
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.deps.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.runtimeconfig.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\WatchStorage.pdb
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Azure.Core.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Azure.Identity.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Bcl.AsyncInterfaces.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Data.SqlClient.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Relational.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Caching.Abstractions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Caching.Memory.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Configuration.Abstractions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Logging.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Logging.Abstractions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Options.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.Primitives.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Identity.Client.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Identity.Client.Extensions.Msal.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Abstractions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.JsonWebTokens.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Logging.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.IdentityModel.Tokens.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.SqlServer.Server.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Win32.SystemEvents.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.ClientModel.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Configuration.ConfigurationManager.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Drawing.Common.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.IdentityModel.Tokens.Jwt.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Memory.Data.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Runtime.Caching.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Security.Cryptography.ProtectedData.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Security.Permissions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Windows.Extensions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.csproj.AssemblyReference.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rpswa.dswa.cache.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.AssemblyInfoInputs.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.AssemblyInfo.cs
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.csproj.CoreCompileInputs.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.MvcApplicationPartsAssemblyInfo.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.RazorAssemblyInfo.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.RazorAssemblyInfo.cs
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rjimswa.dswa.cache.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\scopedcss\bundle\WatchStorage.styles.css
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\scopedcss\projectbundle\WatchStorage.bundle.scp.css
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\88vxrmle6x-{0}-b9sayid5wm-b9sayid5wm.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\xj2uibqnkk-{0}-61n19gt1b8-61n19gt1b8.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\pq3t7ccxa7-{0}-xtxxf3hu2r-xtxxf3hu2r.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\myjsjuevzi-{0}-bqjiyaj88i-bqjiyaj88i.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\us5k8enbny-{0}-c2jlpeoesf-c2jlpeoesf.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\n6q5zri18v-{0}-erw9l3u2r3-erw9l3u2r3.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\2js1sp67d6-{0}-aexeepp0ev-aexeepp0ev.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\fdxxxw4oau-{0}-d7shbmvgxk-d7shbmvgxk.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\q2pkdq01h3-{0}-ausgxo2sd3-ausgxo2sd3.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\oahtla1f38-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zojcbkjitg-{0}-cosvhxvwiu-cosvhxvwiu.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\yzqhpnpzve-{0}-ub07r2b239-ub07r2b239.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\lzacm9lvyb-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qk9p0kllz6-{0}-b7pk76d08c-b7pk76d08c.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\xy0lgq326h-{0}-fsbi9cje9m-fsbi9cje9m.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\uxi4499ktj-{0}-rzd6atqjts-rzd6atqjts.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\bswwg1emg4-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\p0cg1bav7l-{0}-dxx9fxp4il-dxx9fxp4il.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zwqwoxgzsc-{0}-jd9uben2k1-jd9uben2k1.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\65flvar7y0-{0}-khv3u5hwcm-khv3u5hwcm.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\35dmuuo74g-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\b2qo25bsnu-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\30k7yk2y8p-{0}-c2oey78nd0-c2oey78nd0.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\vtt2pn0q9s-{0}-tdbxkamptv-tdbxkamptv.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\rt94f3vovc-{0}-j5mq2jizvt-j5mq2jizvt.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\hxg9l0kbdf-{0}-06098lyss8-06098lyss8.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qshbyh42zo-{0}-nvvlpmu67g-nvvlpmu67g.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\al3lej7ojb-{0}-s35ty4nyc5-s35ty4nyc5.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\7v9u11fkx2-{0}-pj5nd1wqec-pj5nd1wqec.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\59fcn05mel-{0}-46ein0sx1k-46ein0sx1k.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zstfhim129-{0}-v0zj4ognzu-v0zj4ognzu.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qbc9gtgs9u-{0}-37tfw0ft22-37tfw0ft22.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\j6rgy8qlbe-{0}-hrwsygsryq-hrwsygsryq.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\m7h2ym45m1-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zcij867no6-{0}-ft3s53vfgj-ft3s53vfgj.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\sra654zhmi-{0}-6cfz1n2cew-6cfz1n2cew.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\tlaokxly7d-{0}-6pdc2jztkx-6pdc2jztkx.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\m2bl06bjuq-{0}-493y06b0oq-493y06b0oq.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\k15bvy2fbd-{0}-iovd86k7lj-iovd86k7lj.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\m5mwv97wln-{0}-vr1egmr9el-vr1egmr9el.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\50tz9hg0o3-{0}-kbrnm935zg-kbrnm935zg.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\3ek8pwxcfq-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\vsmp9dol66-{0}-y7v9cxd14o-y7v9cxd14o.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\rdj1leu9z1-{0}-notf2xhcfb-notf2xhcfb.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\aw3cd73i0m-{0}-h1s4sie4z3-h1s4sie4z3.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\byjqt9bjmv-{0}-63fj8s7r0e-63fj8s7r0e.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qq3q46oarb-{0}-0j3bgjxly4-0j3bgjxly4.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\qr57e8v2l6-{0}-47otxtyo56-47otxtyo56.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\25swo46gqc-{0}-4v8eqarkd7-4v8eqarkd7.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\6cz3mxyj7a-{0}-356vix0kms-356vix0kms.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\exx7awzeok-{0}-83jwlth58m-83jwlth58m.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\lus00w7hr0-{0}-mrlpezrjn3-mrlpezrjn3.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\d76b1h9hs5-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\vhc1n81o25-{0}-ag7o75518u-ag7o75518u.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\1b9et955np-{0}-x0q3zqp4vz-x0q3zqp4vz.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\71syy8ojww-{0}-0i3buxo5is-0i3buxo5is.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\4efn77if1m-{0}-o1o13a6vjx-o1o13a6vjx.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\zglp6xnsar-{0}-ttgo8qnofa-ttgo8qnofa.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\cngyf7deek-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\mpk3w65ugq-{0}-muycvpuwrr-muycvpuwrr.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\w1mkm7wgse-{0}-87fc7y1x7t-87fc7y1x7t.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\l5sbwgexrw-{0}-mlv21k5csn-mlv21k5csn.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\tstt2u78pf-{0}-9cypy1mj4o-9cypy1mj4o.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\compressed\9iogv1ce2w-{0}-9cypy1mj4o-9cypy1mj4o.gz
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.build.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.build.json.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.development.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\swae.build.ex.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchSto.20C58D9A.Up2Date
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\refint\WatchStorage.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.pdb
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.genruntimeconfig.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\ref\WatchStorage.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Humanizer.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.CodeAnalysis.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.CodeAnalysis.Workspaces.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.EntityFrameworkCore.Design.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.Extensions.DependencyModel.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Microsoft.OpenApi.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Mono.TextTemplating.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Swashbuckle.AspNetCore.Swagger.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.CodeDom.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Composition.AttributedModel.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Composition.Convention.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Composition.Hosting.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Composition.Runtime.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\System.Composition.TypedParts.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\bin\Debug\net9.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\WatchStorage.MvcApplicationPartsAssemblyInfo.cs
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage\WatchStorage\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt

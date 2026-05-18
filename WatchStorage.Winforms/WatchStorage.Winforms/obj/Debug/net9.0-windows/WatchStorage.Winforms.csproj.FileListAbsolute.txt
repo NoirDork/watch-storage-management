@@ -1,0 +1,32 @@
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.exe
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.deps.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.runtimeconfig.json
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.pdb
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.Form1.resources
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.csproj.GenerateResource.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.GeneratedMSBuildEditorConfig.editorconfig
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.AssemblyInfoInputs.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.AssemblyInfo.cs
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.csproj.CoreCompileInputs.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\refint\WatchStorage.Winforms.dll
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.pdb
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.genruntimeconfig.cache
+D:\.NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\ref\WatchStorage.Winforms.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.exe
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.deps.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.runtimeconfig.json
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\bin\Debug\net9.0-windows\WatchStorage.Winforms.pdb
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.Form1.resources
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.csproj.GenerateResource.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.GeneratedMSBuildEditorConfig.editorconfig
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.AssemblyInfoInputs.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.AssemblyInfo.cs
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.csproj.CoreCompileInputs.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\refint\WatchStorage.Winforms.dll
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.pdb
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\WatchStorage.Winforms.genruntimeconfig.cache
+D:\Tai Lieu\Cong nghe NET\Watch-Storage-FinalTerm\WatchStorage.Winforms\WatchStorage.Winforms\obj\Debug\net9.0-windows\ref\WatchStorage.Winforms.dll
